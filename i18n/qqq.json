@@ -1,0 +1,14 @@
+{
+  "@metadata": {
+    "authors": [
+      "Vcrelt373246"
+    ]
+  },
+  "playersynth-desc": "Extension description shown in Special:Version.",
+  "playersynth-play": "Label for the button that initiates Web Audio synthesis playback.",
+  "playersynth-stop": "Label for the button that stops active playback.",
+  "playersynth-download-wav": "Label for the button that encodes synthesis to a WAV file download.",
+  "playersynth-invalid-data": "Error message displayed when audio sequence parsing fails.",
+  "playersynth-track-title": "Default fallback header title for synthesized melody blocks.",
+  "playersynth-unsupported-format": "Error displayed when an invalid parser tag type attribute is supplied."
+}

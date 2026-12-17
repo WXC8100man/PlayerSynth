@@ -1,0 +1,14 @@
+{
+  "@metadata": {
+    "authors": [
+      "Vcrelt373246"
+    ]
+  },
+  "playersynth-desc": "Client-side audio synthesizer and parser for RTTTL and iMelody ringtone formats.",
+  "playersynth-play": "Play",
+  "playersynth-stop": "Stop",
+  "playersynth-download-wav": "Download WAV",
+  "playersynth-invalid-data": "Unable to parse melody syntax. Please verify data format.",
+  "playersynth-track-title": "Tone Track",
+  "playersynth-unsupported-format": "Unsupported melody format specified."
+}

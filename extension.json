@@ -1,0 +1,84 @@
+{
+  "name": "PlayerSynth",
+  "version": "1.0.0",
+  "author": "Vcrelt373246",
+  "url": "https://www.mediawiki.org/wiki/Extension:PlayerSynth",
+  "descriptionmsg": "playersynth-desc",
+  "license-name": "GPL-2.0-or-later",
+  "type": "parserhook",
+  "requires": {
+    "MediaWiki": ">= 1.35.0"
+  },
+  "config": {
+    "PlayerSynthSoundFontPaths": {
+      "value": {
+        "windows": "C:\\ProgramData\\soundfonts\\default.sf2",
+        "macos": "/Library/Audio/Sounds/Banks/default.sf2",
+        "linux": "/usr/share/sounds/sf2/default.sf2"
+      },
+      "description": "OS-specific filesystem paths to the default SoundFont (.sf2) used for mid, midi, smf, xmf, mxmf, imy, and rtttl playback."
+    },
+    "PlayerSynthMxmfSoundFontPath": {
+      "value": {
+        "windows": "C:\\ProgramData\\soundfonts\\mxmf_mobile.sf2",
+        "macos": "/Library/Audio/Sounds/Banks/mxmf_mobile.sf2",
+        "linux": "/usr/share/sounds/sf2/mxmf_mobile.sf2"
+      },
+      "description": "SoundFont path for Mobile XMF (.mxmf) fallback/override synthesis. Accepts a string path or an array keyed by 'windows', 'macos', and 'linux'.”
+    },
+    "PlayerSynthSupportedFormats": {
+      "value": [ "mid", "midi", "smf", "xmf", "mxmf", "imy", "rtttl" ],
+      "description": "List of audio formats handled by PlayerSynth."
+    }
+  },
+  "constants": {
+    "NS_RTTTL": 2900,
+    "NS_RTTTL_TALK": 2901
+  },
+  "ExtraNamespaces": {
+    "2900": "RTTTL",
+    "2901": "RTTTL_talk"
+  },
+  "NamespacesWithSubpages": {
+    "2900": true
+  },
+  "MessagesDirs": {
+    "PlayerSynth": [
+      "i18n"
+    ]
+  },
+  "AutoloadClasses": {
+    "MediaWiki\\Extension\\PlayerSynth\\Hooks": "includes/Hooks.php",
+    "MediaWiki\\Extension\\PlayerSynth\\ParserTagHandler": "includes/ParserTagHandler.php",
+    "MediaWiki\\Extension\\PlayerSynth\\RtttlConverter": "includes/RtttlConverter.php"
+  },
+  "Hooks": {
+    "ParserFirstCallInit": "MediaWiki\\Extension\\PlayerSynth\\Hooks::onParserFirstCallInit",
+    "BeforePageDisplay": "MediaWiki\\Extension\\PlayerSynth\\Hooks::onBeforePageDisplay",
+    "ResourceLoaderGetConfigVars": "MediaWiki\\Extension\\PlayerSynth\\Hooks::onResourceLoaderGetConfigVars"
+  },
+  "ResourceModules": {
+    "ext.playerSynth": {
+      "scripts": [
+        "modules/ext.playerSynth.js"
+      ],
+      "styles": [
+        "modules/ext.playerSynth.css"
+      ],
+      "messages": [
+        "playersynth-play",
+        "playersynth-stop",
+        "playersynth-download-wav",
+        "playersynth-invalid-data"
+      ],
+      "dependencies": [
+        "mediawiki.util"
+      ],
+      "targets": [
+        "desktop",
+        "mobile"
+      ]
+    }
+  },
+  "manifest_version": 2
+}
