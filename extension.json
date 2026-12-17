@@ -24,7 +24,7 @@
         "macos": "/Library/Audio/Sounds/Banks/mxmf_mobile.sf2",
         "linux": "/usr/share/sounds/sf2/mxmf_mobile.sf2"
       },
-      "description": "SoundFont path for Mobile XMF (.mxmf) fallback/override synthesis. Accepts a string path or an array keyed by 'windows', 'macos', and 'linux'.”
+      "description": "SoundFont path for Mobile XMF (.mxmf) fallback/override synthesis. Accepts a string path or an array keyed by 'windows', 'macos', and 'linux'."
     },
     "PlayerSynthSupportedFormats": {
       "value": [ "mid", "midi", "smf", "xmf", "mxmf", "imy", "rtttl" ],
