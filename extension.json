@@ -16,7 +16,7 @@
         "macos": "/Library/Audio/Sounds/Banks/default.sf2",
         "linux": "/usr/share/sounds/sf2/default.sf2"
       },
-      "description": "OS-specific filesystem paths to the default SoundFont (.sf2) used for mid, midi, smf, xmf, mxmf, imy, and rtttl playback."
+      "description": "SoundFont path for Mobile XMF (.mxmf) fallback/override synthesis. Accepts a string path or an array keyed by 'windows', 'macos', and 'linux'."
     },
     "PlayerSynthMxmfSoundFontPath": {
       "value": {
