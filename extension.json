@@ -31,17 +31,21 @@
       "description": "List of audio formats handled by PlayerSynth."
     }
   },
-  "constants": {
-    "NS_RTTTL": 2900,
-    "NS_RTTTL_TALK": 2901
-  },
-  "ExtraNamespaces": {
-    "2900": "RTTTL",
-    "2901": "RTTTL_talk"
-  },
-  "NamespacesWithSubpages": {
-    "2900": true
-  },
+  "namespaces": [
+    {
+      "id": 2900,
+      "constant": "NS_RTTTL",
+      "name": "RTTTL",
+      "subpages": true,
+      "content": true
+    },
+    {
+      "id": 2901,
+      "constant": "NS_RTTTL_TALK",
+      "name": "RTTTL_talk",
+      "subpages": true
+    }
+  ],
   "MessagesDirs": {
     "PlayerSynth": [
       "i18n"
