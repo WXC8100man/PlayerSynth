@@ -18,7 +18,7 @@ class ParserTagHandler {
      * @return string HTML output
      */
     public static function renderTag( ?string $input, array $args, Parser $parser, PPFrame $frame ): string {
-        $parser->getOutput()->addModules( 'ext.playerSynth' );
+        $parser->getOutput()->addModules( [ 'ext.playerSynth' ] );
 
         $rawText = trim( (string)$input );
         $format = isset( $args['type'] ) ? strtoupper( trim( $args['type'] ) ) : 'RTTTL';
