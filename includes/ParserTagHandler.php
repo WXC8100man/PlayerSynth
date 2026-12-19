@@ -2,7 +2,7 @@
 
 namespace MediaWiki\Extension\PlayerSynth;
 
-use Html;
+use MediaWiki\Html\Html;
 use Parser;
 use PPFrame;
 
