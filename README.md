@@ -33,10 +33,7 @@ extensions/PlayerSynth/
 │   └── RtttlConverter.php
 └── modules/
     ├── ext.playerSynth.css
-    ├── ext.playerSynth.js
-    └── lib/
-        ├── Android.sf2
-        └── README.md
+    └── ext.playerSynth.js
 ```
 
 ## Requirements
